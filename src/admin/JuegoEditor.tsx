@@ -77,8 +77,8 @@ export default function JuegoEditor({ config }: { config: GithubConfig }) {
   return (
     <>
       <PageHeader
-        title="Juego de cartas"
-        description="Las cartas del juego “Conoce a nuestros egresados”. En la página salen en orden al azar, como una baraja."
+        title="Juego Alumni USB"
+        description="Los egresados del juego «¿Cómo estás de percepción?» y de las cartas del modo libre. Cada uno necesita foto (de la cara, sin logos) y ocupación: el juego pide adivinar la ocupación."
         actions={<Button variant="primary" onClick={() => abrir(-1)}>+ Agregar carta</Button>}
       />
 

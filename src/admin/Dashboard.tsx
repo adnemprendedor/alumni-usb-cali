@@ -53,7 +53,7 @@ export default function Dashboard({ config, ir }: { config: GithubConfig; ir: (s
 
   return (
     <>
-      <PageHeader title="Escritorio" description="Bienvenida al panel de ADN Emprendedor. Elige qué quieres cambiar." />
+      <PageHeader title="Escritorio" description="Bienvenida al panel de la Red Alumni USB Cali. Elige qué quieres cambiar." />
 
       <Card>
         <ol className="grid gap-4 text-sm text-[#1d2327] sm:grid-cols-3">
